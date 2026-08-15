@@ -1,3 +1,5 @@
+
+
 :warning: Deprecated, moved to https://gitlab.com/bingen/rpi_docker_home_server
 
 # Docker Home Server for Raspberry Pi
@@ -259,7 +261,7 @@ You can generate the password with:
 
 You can use the following script to add users if you have previously created `ldif` files:
 
-    ./add_users <your-stack-name>
+    ./add_users.sh <your-stack-name>
 
 
 MariaDB
